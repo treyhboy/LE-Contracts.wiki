@@ -103,7 +103,19 @@
 ```json
 {
     "visible_cards": "int",
-    "aspect_ratio": "int",
+    "item_config":{
+      "aspect_ratio": "float"
+    }
+  "items": [
+    {
+      "image_url": "string",
+      "deeplink": "string",
+    },
+    {
+      "image_url": "string",
+      "deeplink": "string",
+    }
+  ]
 }
 ```
 * Product Shelf Container
