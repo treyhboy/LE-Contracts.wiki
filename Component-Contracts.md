@@ -22,11 +22,10 @@
   },
   "image": {
     "url": "string",
+    "color_hex": "string",
     "border": {
       "color_hex": "string",
-      "width": "float32"
-    },
-    "color_hex": "string"
+    }
   },
   "button": {
     "text": "string",
