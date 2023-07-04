@@ -141,7 +141,6 @@
 ```
 * Carousel Component
 * Image Component
-* Image Component
 ```json
 {
     "url": "string",
