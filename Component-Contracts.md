@@ -105,8 +105,8 @@
 ```json
 {
   "bg_color_hex": "string",
+  "theme": "string",
   "column_count": "int",
-  "corner_radius": "int",
   "deeplink": "string",
   "items": [
     {
