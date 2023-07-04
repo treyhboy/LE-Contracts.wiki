@@ -22,15 +22,11 @@
   },
   "image": {
     "url": "string",
-    "aspect_ratio": "float32",
-    "height": "float32",
-    "width": "float32",
     "border": {
       "color_hex": "string",
       "width": "float32"
     },
-    "color_hex": "string",
-    "is_rounded": "bool"
+    "color_hex": "string"
   },
   "button": {
     "text": "string",
@@ -38,9 +34,6 @@
   },
   "bg_color_hex": "string",
   "deeplink": "string",
-  "tag": "string",
-  "is_sponsored": "bool",
-  "brand_name": "string"
 }
 ```
 * Lottie Header
@@ -148,6 +141,16 @@
 ```
 * Carousel Component
 * Image Component
+* Image Component
+```json
+{
+    "url": "string",
+    "aspect_ratio": "float32",
+    "height": "float32",
+    "width": "float32",
+    "deeplink": "string",
+}
+```
 
 ## Page Level Components
 * Cart Strip
