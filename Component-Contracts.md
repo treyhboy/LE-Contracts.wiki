@@ -31,8 +31,7 @@
     "text": "string",
     "deeplink": "string"
   },
-  "bg_color_hex": "string",
-  "deeplink": "string",
+  "bg_color_hex": "string"
 }
 ```
 * Lottie Header
@@ -54,13 +53,6 @@
   "url": "string",
   "deeplink": "string",
   "aspect_ratio": "float32",
-  "height": "float32",
-  "width": "float32",
-  "border": {
-    "color_hex": "string",
-    "width": "float32"
-  },
-  "color_hex": "string"
 }
 ```
 
@@ -71,13 +63,6 @@
   "url": "string",
   "deeplink": "string",
   "aspect_ratio": "float32",
-  "height": "float32",
-  "width": "float32",
-  "border": {
-    "color_hex": "string",
-    "width": "float32"
-  },
-  "color_hex": "string"
 }
 ```
 * Text Footer
@@ -99,21 +84,17 @@
   "bg_color_hex": "string",
   "theme": "string",
   "column_count": "int",
-  "deeplink": "string",
+  "item_config":{
+    "aspect_ratio": "float"
+  }
   "items": [
     {
-      "wide_image_url": "string",
-      "narrow_image_url": "string",
-      "aspect_ratio": "float",
+      "image_url": "string",
       "deeplink": "string",
-      "bg_color_hex": "string"
     },
     {
-      "wide_image_url": "string",
-      "narrow_image_url": "string",
-      "aspect_ratio": "float",
+      "image_url": "string",
       "deeplink": "string",
-      "bg_color_hex": "string"
     }
   ]
 }
