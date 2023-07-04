@@ -110,13 +110,15 @@
   "deeplink": "string",
   "items": [
     {
-      "url": "string",
+      "wide_image_url": "string",
+      "narrow_image_url": "string",
       "aspect_ratio": "float",
       "deeplink": "string",
       "bg_color_hex": "string"
     },
     {
-      "url": "string",
+      "wide_image_url": "string",
+      "narrow_image_url": "string",
       "aspect_ratio": "float",
       "deeplink": "string",
       "bg_color_hex": "string"
